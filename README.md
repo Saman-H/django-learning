@@ -16,12 +16,16 @@ This repository contains practical exercises and projects developed while learni
 
 ## Current Progress
 
+## Current Progress
+
 - [x] Created initial Django project
 - [x] Set up Python virtual environment
 - [x] Installed Django
-- [ ] Create and configure the first Django application
-- [ ] Implement views and URL routing
-- [ ] Learn Django Templates
+- [x] Created and configured the first Django application
+- [x] Implemented basic views and URL routing
+- [x] Created basic HTML templates (index, about, contact)
+- [ ] Learn Django Template Language (DTL)
+- [ ] Build dynamic HTML pages
 - [ ] Work with Django Models and databases
 
 ## Project Structure
@@ -48,7 +52,7 @@ django-learning/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Saman-H/django-learning
 ```
 
 Create and activate a virtual environment:
