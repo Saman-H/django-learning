@@ -2,7 +2,7 @@
 
 A hands-on project for learning Django and developing practical backend development skills with Python.
 
-This repository documents my progress in learning Django, building web applications, working with templates, and understanding the structure of a Django project.
+This repository documents my progress in learning Django, building web applications, working with templates, managing databases, and understanding the structure of a Django project.
 
 ## Technologies
 
@@ -28,6 +28,16 @@ django-learning/
 │   └── wsgi.py
 │
 ├── website/
+│   ├── migrations/
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+│
+├── blog/
 │   ├── migrations/
 │   ├── __init__.py
 │   ├── admin.py
@@ -67,19 +77,38 @@ django-learning/
 - [x] Created the initial Django project.
 - [x] Set up a Python virtual environment.
 - [x] Installed Django.
-- [x] Created and configured the first Django application.
+- [x] Created and configured Django applications (`website` and `blog`).
 - [x] Implemented views and URL routing.
 - [x] Created HTML templates.
 - [x] Integrated a Bootstrap-based website template.
 - [x] Organized static assets (CSS, JavaScript, images, fonts, and SCSS).
 - [x] Implemented template inheritance using `base.html`.
 - [x] Configured named URLs and application namespaces.
+- [x] Created a separate Blog application with dedicated URL routing.
+- [x] Implemented Django models for blog posts and contact messages.
+- [x] Configured model fields, metadata, ordering, and string representations.
+- [x] Registered models in Django Admin.
+- [x] Customized Django Admin list displays, search fields, and date hierarchy.
 - [ ] Learn more Django Template Language (DTL).
-- [ ] Build dynamic pages.
-- [ ] Work with Django Models and databases.
+- [ ] Build dynamic pages using database data.
+- [ ] Perform database migrations and explore database management.
 - [ ] Implement CRUD operations.
 - [ ] Learn Django Forms.
 - [ ] Build authentication and user management.
+
+## Models & Django Admin
+
+The project currently includes the following models:
+
+**Blog App**
+- `Post`: Stores blog post information, including title, content, view count, publication status, and timestamps.
+- Configured model ordering to display the newest posts first.
+- Customized Django Admin with list display, search functionality, and date hierarchy.
+
+**Website App**
+- `Contact`: Stores contact form submissions, including name, email, subject, message, and timestamps.
+- Configured model ordering and string representation.
+- Added Django Admin configuration for managing contact messages.
 
 ## Installation & Setup
 
