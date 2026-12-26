@@ -2,7 +2,7 @@
 
 A hands-on project for learning Django and developing practical backend development skills with Python.
 
-This repository documents my progress in learning Django, building web applications, working with templates, managing databases, and understanding the structure of a Django project.
+This repository documents my progress in learning Django, building web applications, working with templates, managing databases, and implementing dynamic functionality using Django's ORM and Template Language.
 
 ## Technologies
 
@@ -89,9 +89,14 @@ django-learning/
 - [x] Configured model fields, metadata, ordering, and string representations.
 - [x] Registered models in Django Admin.
 - [x] Customized Django Admin list displays, search fields, and date hierarchy.
-- [ ] Learn more Django Template Language (DTL).
-- [ ] Build dynamic pages using database data.
-- [ ] Perform database migrations and explore database management.
+- [x] Retrieved published blog posts from the database using Django ORM.
+- [x] Displayed database records dynamically using Django Template Language (DTL).
+- [x] Used template variables and loops to render blog post information.
+- [x] Implemented dynamic blog detail pages using post IDs.
+- [x] Used `get_object_or_404` to retrieve individual blog posts.
+- [x] Configured dynamic URL patterns with integer parameters.
+- [x] Updated Django Admin to display post status and publication dates.
+- [ ] Explore more Django Template Language (DTL) features.
 - [ ] Implement CRUD operations.
 - [ ] Learn Django Forms.
 - [ ] Build authentication and user management.
@@ -101,14 +106,30 @@ django-learning/
 The project currently includes the following models:
 
 **Blog App**
+
 - `Post`: Stores blog post information, including title, content, view count, publication status, and timestamps.
 - Configured model ordering to display the newest posts first.
-- Customized Django Admin with list display, search functionality, and date hierarchy.
+- Customized Django Admin with list displays, search functionality, and date hierarchy.
+- Added status and publication date to the admin list display.
 
 **Website App**
+
 - `Contact`: Stores contact form submissions, including name, email, subject, message, and timestamps.
 - Configured model ordering and string representation.
 - Added Django Admin configuration for managing contact messages.
+
+## Dynamic Blog Functionality
+
+The Blog application retrieves content directly from the database using Django ORM.
+
+Implemented features include:
+
+- Fetching published posts from the database.
+- Dynamically displaying blog posts using Django Template Language (DTL).
+- Using template loops and variables to render post information.
+- Creating individual blog detail pages based on post IDs.
+- Using `get_object_or_404` to retrieve specific posts.
+- Configuring dynamic URL patterns for individual blog posts.
 
 ## Installation & Setup
 
