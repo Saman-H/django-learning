@@ -96,6 +96,10 @@ django-learning/
 - [x] Used `get_object_or_404` to retrieve individual blog posts.
 - [x] Configured dynamic URL patterns with integer parameters.
 - [x] Updated Django Admin to display post status and publication dates.
+- [x] Added author relationships to blog posts using Django ForeignKey.
+- [x] Configured author filtering in Django Admin.
+- [x] Displayed the author's username dynamically on blog post pages.
+- [x] Restricted blog detail pages to published posts only.
 - [ ] Explore more Django Template Language (DTL) features.
 - [ ] Implement CRUD operations.
 - [ ] Learn Django Forms.
@@ -107,10 +111,11 @@ The project currently includes the following models:
 
 **Blog App**
 
-- `Post`: Stores blog post information, including title, content, view count, publication status, and timestamps.
+- `Post`: Stores blog post information, including title, content, view count, publication status, author, and timestamps.
 - Configured model ordering to display the newest posts first.
 - Customized Django Admin with list displays, search functionality, and date hierarchy.
-- Added status and publication date to the admin list display.
+- Added status, author, and publication date to the admin list display.
+- Added author filtering to Django Admin.
 
 **Website App**
 
@@ -130,6 +135,8 @@ Implemented features include:
 - Creating individual blog detail pages based on post IDs.
 - Using `get_object_or_404` to retrieve specific posts.
 - Configuring dynamic URL patterns for individual blog posts.
+- Displaying the author's username dynamically on blog post pages.
+- Restricting access to unpublished posts on individual blog detail pages.
 
 ## Installation & Setup
 
