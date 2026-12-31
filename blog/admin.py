@@ -1,7 +1,7 @@
 from django.contrib import admin
 
 # Register your models here.
-from blog.models import Post
+from blog.models import Post , Category
 
 
 class PostAdmin(admin.ModelAdmin):
@@ -10,5 +10,7 @@ class PostAdmin(admin.ModelAdmin):
     list_display = ('title' ,'author', 'counted_views','status' ,'created_date' , 'published_date')
     list_filter = ('status','author',)
     search_fields = [ 'title' , 'content']
-
+    
+admin.site.register(Category)
 admin.site.register(Post , PostAdmin)
+

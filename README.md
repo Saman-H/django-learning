@@ -100,6 +100,11 @@ django-learning/
 - [x] Configured author filtering in Django Admin.
 - [x] Displayed the author's username dynamically on blog post pages.
 - [x] Restricted blog detail pages to published posts only.
+- [x] Created a Category model for organizing blog posts.
+- [x] Implemented ManyToMany relationships between posts and categories.
+- [x] Added image upload support for blog posts using ImageField.
+- [x] Configured a default image for blog posts.
+- [x] Displayed dynamic post images in blog templates.
 - [ ] Explore more Django Template Language (DTL) features.
 - [ ] Implement CRUD operations.
 - [ ] Learn Django Forms.
@@ -116,6 +121,11 @@ The project currently includes the following models:
 - Customized Django Admin with list displays, search functionality, and date hierarchy.
 - Added status, author, and publication date to the admin list display.
 - Added author filtering to Django Admin.
+- Added image upload support with a default image for blog posts.
+
+- `Category`: Stores blog post categories.
+- Implemented a ManyToMany relationship between posts and categories.
+- Registered the Category model in Django Admin.
 
 **Website App**
 
@@ -137,6 +147,7 @@ Implemented features include:
 - Configuring dynamic URL patterns for individual blog posts.
 - Displaying the author's username dynamically on blog post pages.
 - Restricting access to unpublished posts on individual blog detail pages.
+- Dynamically displaying uploaded post images using Django templates.
 
 ## Installation & Setup
 
